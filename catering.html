@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book artisanal pastry platters, sandwich boxes, and coffee carafes for your office or event.">
+    <title>Catering & Events | Hearth & Harvest</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Hearth and Harvest Bakery Logo" class="site-logo">
+            </a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu & Order</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html" class="active">Catering</a></li>
+                <li><a href="rewards.html">Rewards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="menu.html" class="btn btn-primary">Order Pickup</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Gather Around the Table</h1>
+            <p>Effortless morning pastry spreads, artisan sourdough lunch boxes, and freshly brewed coffee service.</p>
+        </section>
+
+        <section class="catering-packages">
+            <h2>Catering Packages</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Package Tier</th>
+                        <th scope="col">Serves</th>
+                        <th scope="col">Includes</th>
+                        <th scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Morning Boardroom Box</td>
+                        <td>10 – 12 Guests</td>
+                        <td>12 assorted croissants & muffins, seasonal fruit bowl, 96 oz coffee tote</td>
+                        <td>$85.00</td>
+                    </tr>
+                    <tr>
+                        <td>Artisan Lunch Spread</td>
+                        <td>15 – 20 Guests</td>
+                        <td>20 half-sandwiches on house sourdough, mixed greens salad, 20 cookies</td>
+                        <td>$195.00</td>
+                    </tr>
+                    <tr>
+                        <td>Weekend Brunch Table</td>
+                        <td>25 – 30 Guests</td>
+                        <td>Assorted pastries, quiche platters, sourdough loaves with cultured butter, 2 coffee totes</td>
+                        <td>$320.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="catering-form-section">
+            <h2>Request a Catering Order</h2>
+            <p>Please submit requests at least 48 hours prior to your event.</p>
+            <form id="catering-form" class="site-form">
+                <label for="client-name">Full Name:</label>
+                <input type="text" id="client-name" name="client-name" required>
+
+                <label for="client-email">Email Address:</label>
+                <input type="email" id="client-email" name="client-email" required>
+
+                <label for="event-date">Event Date:</label>
+                <input type="date" id="event-date" name="event-date" required>
+
+                <label for="guest-count">Estimated Guest Count:</label>
+                <input type="number" id="guest-count" name="guest-count" min="8" max="200" value="12" required>
+
+                <label for="package-select">Select Package:</label>
+                <select id="package-select" name="package-select">
+                    <option value="boardroom">Morning Boardroom Box ($85)</option>
+                    <option value="lunch">Artisan Lunch Spread ($195)</option>
+                    <option value="brunch">Weekend Brunch Table ($320)</option>
+                    <option value="custom">Custom Event Menu</option>
+                </select>
+
+                <label for="dietary-notes">Dietary Restrictions or Delivery Notes:</label>
+                <textarea id="dietary-notes" name="dietary-notes" rows="4" placeholder="Let us know about nut allergies, gluten-free requests, or delivery instructions..."></textarea>
+
+                <button type="submit" class="btn btn-large">Submit Catering Inquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Hearth & Harvest Artisanal Bakery & Café. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
