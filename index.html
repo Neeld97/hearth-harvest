@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hearth & Harvest Artisanal Bakery & Café - Fresh sourdough, pastries, coffee, and quick online ordering.">
+    <title>Hearth & Harvest | Artisanal Bakery & Café</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+</head>
+<body>
+
+    <!-- Site Header & Global Navigation -->
+    <header class="site-header">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Hearth and Harvest Bakery Logo" class="site-logo">
+            </a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu & Order</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="rewards.html">Rewards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="menu.html" class="btn btn-primary">Order Pickup</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Crafted Fresh Every Morning</h1>
+                <p>Artisanal sourdough, hand-laminated pastries, and locally roasted espresso.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-large">Browse Menu</a>
+                    <a href="#story" class="btn btn-secondary">Our Process</a>
+                </div>
+            </div>
+            <div class="hero-video-container">
+                <video autoplay loop muted playsinline poster="images/video-poster.jpg">
+                    <source src="media/baking-process.mp4" type="video/mp4">
+                    <source src="media/baking-process.webm" type="video/webm">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </section>
+        <section class="soundscape-section">
+            <h2>Experience the Bakery Ambience</h2>
+            <p>Listen to the soothing morning sounds of our kitchen and cafe:</p>
+            <audio controls preload="none">
+                <source src="media/bakery-ambience.mp3" type="audio/mpeg">
+                <source src="media/bakery-ambience.ogg" type="audio/ogg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section class="featured-products">
+            <h2>Daily Favorites</h2>
+            <div class="product-grid">
+                
+                <article class="product-card">
+                    <img src="images/sourdough-boule.jpg" alt="Rustic Country Sourdough Boule">
+                    <h3>Country Sourdough Boule</h3>
+                    <p class="description">Naturally leavened with a crispy crust and chewy interior.</p>
+                    <p class="price">$8.50</p>
+                    <button class="btn btn-add" data-id="101">Add to Order</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/almond-croissant.jpg" alt="Flaky Almond Croissant">
+                    <h3>Twice-Baked Almond Croissant</h3>
+                    <p class="description">Filled with rich almond frangipane and topped with toasted flakes.</p>
+                    <p class="price">$5.25</p>
+                    <button class="btn btn-add" data-id="102">Add to Order</button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="suppliers-section">
+            <h2>Our Local Ingredient Partners</h2>
+            <table class="data-table">
+                <caption>Sourcing Transparency & Local Agriculture Partnerships</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Ingredient</th>
+                        <th scope="col">Supplier / Farm</th>
+                        <th scope="col">Location</th>
+                        <th scope="col">Certification</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Organic Heirloom Wheat</td>
+                        <td>Sunridge Grain Mill</td>
+                        <td>St. Augustine, FL</td>
+                        <td>USDA Organic</td>
+                    </tr>
+                    <tr>
+                        <td>Grass-Fed Dairy & Butter</td>
+                        <td>Oak Creek Creamery</td>
+                        <td>Ocala, FL</td>
+                        <td>Non-GMO Verified</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="newsletter-section">
+            <h2>Join Hearth Rewards</h2>
+            <p>Sign up to receive 15% off your first order and earn rewards points on every meal.</p>
+            
+            <form action="#" method="post" class="rewards-form">
+                <div class="form-group">
+                    <label for="user-name">Full Name:</label>
+                    <input type="text" id="user-name" name="name" required placeholder="Jane Doe">
+                </div>
+                <div class="form-group">
+                    <label for="user-email">Email Address:</label>
+                    <input type="email" id="user-email" name="email" required placeholder="jane@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="pref-location">Preferred Bakery Location:</label>
+                    <select id="pref-location" name="location">
+                        <option value="downtown">Downtown Main St.</option>
+                        <option value="westside">Westside Plaza</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-submit">Subscribe & Earn</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Hearth & Harvest</h3>
+                <p>Handcrafted sourdough & daily fast-casual dining.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="catering.html">Catering</a></li>
+                    <li><a href="contact.html">Hours & Directions</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Store Hours</h4>
+                <p>Mon - Sat: 6:30 AM - 6:00 PM</p>
+                <p>Sun: 7:00 AM - 3:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hearth & Harvest Café. Built for CIS2321 Course Project.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

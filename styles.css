@@ -1,0 +1,440 @@
+/* ====================================
+   Hearth & Harvest Bakery & Cafe
+   Main Stylesheet
+===================================== */
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf6ef;
+    color: #3e3025;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #513a29;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #fffaf1;
+    border-bottom: 2px solid #d6b889;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-logo {
+    width: 85px;
+    height: auto;
+    display: block;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #513a29;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #b47735;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    background-color: #8b5e35;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #684326;
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: #a56c32;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: white;
+}
+
+.btn-large {
+    padding: 14px 30px;
+    font-size: 1.05rem;
+}
+
+/* Hero Section */
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 7%;
+    background-color: #e9d7bd;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+    color: #634c37;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-video-container video {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Bakery Ambience */
+.soundscape-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fffaf1;
+}
+
+.soundscape-section p {
+    margin-bottom: 20px;
+}
+
+.soundscape-section audio {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Featured Products */
+.featured-products {
+    padding: 65px 7%;
+    text-align: center;
+    background-color: #f5ede1;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 30px auto 0;
+}
+
+.product-card {
+    background-color: #fffaf1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #746251;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #98612e;
+    margin-bottom: 15px;
+}
+
+.btn-add {
+    width: 100%;
+}
+
+/* Supplier Table */
+.suppliers-section {
+    padding: 65px 7%;
+    text-align: center;
+    background-color: #fffaf1;
+}
+
+.data-table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.data-table caption {
+    padding: 12px;
+    font-style: italic;
+    color: #746251;
+}
+
+.data-table th,
+.data-table td {
+    padding: 15px;
+    border: 1px solid #dfd1bd;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #795536;
+    color: white;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f5ede1;
+}
+
+/* Newsletter / Rewards */
+.newsletter-section {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: #e9d7bd;
+}
+
+.newsletter-section p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.rewards-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #fffaf1;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #513a29;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbb99f;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #a56c32;
+    border-color: #a56c32;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #39291e;
+    color: #f8eee0;
+    padding: 45px 7% 15px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto 35px;
+}
+
+.site-footer h3,
+.site-footer h4 {
+    color: #e5bd83;
+    margin-bottom: 12px;
+}
+
+.site-footer p {
+    color: #e4d6c5;
+    margin-bottom: 8px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a {
+    color: #f8eee0;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #e5bd83;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #70553d;
+    padding-top: 18px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+    .site-header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 600px) {
+    .site-header {
+        justify-content: center;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .header-actions {
+        justify-content: center;
+    }
+
+    .hero-section {
+        padding: 45px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-video-container video {
+        height: 230px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .data-table {
+        font-size: 0.8rem;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 8px 5px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+}
