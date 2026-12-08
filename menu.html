@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order fresh sourdough loaves, laminated pastries, and specialty espresso online from Hearth & Harvest.">
+    <title>Menu & Online Order | Hearth & Harvest</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Hearth and Harvest Bakery Logo" class="site-logo">
+            </a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu & Order</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="rewards.html">Rewards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#order-cart" class="btn btn-primary">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Daily Bake Menu</h1>
+            <p>Baked in small batches every morning. Select items below for same-day café pickup.</p>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="menu-grid-section">
+            <h2>Artisan Loaves & Pastries</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="images/country-sourdough.jpg" alt="Crusty Country Sourdough Loaf">
+                    <h3>Country Sourdough Boule</h3>
+                    <p>36-hour cold-fermented organic white and whole wheat flour.</p>
+                    <p class="price">$8.50</p>
+                    <button type="button" class="btn btn-primary add-to-cart" data-name="Country Sourdough Boule" data-price="8.50">Add to Order</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/almond-croissant.jpg" alt="Flaky Almond Frangipane Croissant">
+                    <h3>Twice-Baked Almond Croissant</h3>
+                    <p>Cultured butter pastry filled with house almond frangipane and toasted sliced almonds.</p>
+                    <p class="price">$5.25</p>
+                    <button type="button" class="btn btn-primary add-to-cart" data-name="Twice-Baked Almond Croissant" data-price="5.25">Add to Order</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/cardamom-knot.jpg" alt="Braided Swedish Cardamom Bun">
+                    <h3>Spiced Cardamom Knot</h3>
+                    <p>Freshly ground green cardamom, brown sugar glaze, and pearl sugar.</p>
+                    <p class="price">$4.75</p>
+                    <button type="button" class="btn btn-primary add-to-cart" data-name="Spiced Cardamom Knot" data-price="4.75">Add to Order</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/honey-latte.jpg" alt="Iced Wildflower Honey Oat Latte">
+                    <h3>Wildflower Honey Oat Latte</h3>
+                    <p>Double shot of local medium-roast espresso, steamed oat milk, and raw honey.</p>
+                    <p class="price">$5.75</p>
+                    <button type="button" class="btn btn-primary add-to-cart" data-name="Wildflower Honey Oat Latte" data-price="5.75">Add to Order</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Required HTML Table: Nutrition & Allergen Guide -->
+        <section class="nutrition-section">
+            <h2>Nutrition & Allergen Information</h2>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <caption>Daily Bake Dietary & Ingredient Reference</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Menu Item</th>
+                            <th scope="col">Serving Size</th>
+                            <th scope="col">Calories</th>
+                            <th scope="col">Allergens</th>
+                            <th scope="col">Dietary Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Country Sourdough Boule</td>
+                            <td>1 slice (65g)</td>
+                            <td>160 kcal</td>
+                            <td>Wheat</td>
+                            <td>Vegan, No Added Sugar</td>
+                        </tr>
+                        <tr>
+                            <td>Twice-Baked Almond Croissant</td>
+                            <td>1 pastry (115g)</td>
+                            <td>420 kcal</td>
+                            <td>Wheat, Dairy, Eggs, Tree Nuts (Almond)</td>
+                            <td>Vegetarian</td>
+                        </tr>
+                        <tr>
+                            <td>Spiced Cardamom Knot</td>
+                            <td>1 bun (95g)</td>
+                            <td>310 kcal</td>
+                            <td>Wheat, Dairy</td>
+                            <td>Vegetarian</td>
+                        </tr>
+                        <tr>
+                            <td>Wildflower Honey Oat Latte</td>
+                            <td>12 fl oz</td>
+                            <td>190 kcal</td>
+                            <td>None (Made on shared equipment)</td>
+                            <td>Dairy-Free, Vegetarian</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Interactive Checkout Summary -->
+        <section id="order-cart" class="cart-section">
+            <h2>Your Pickup Order</h2>
+            <ul id="cart-items-list">
+                <li>Your cart is currently empty.</li>
+            </ul>
+            <p class="cart-total"><strong>Estimated Total: $<span id="cart-total">0.00</span></strong></p>
+            <form id="checkout-form" class="site-form">
+                <label for="pickup-name">Pickup Name:</label>
+                <input type="text" id="pickup-name" name="pickup-name" required placeholder="Enter your name">
+
+                <label for="pickup-time">Preferred Pickup Time:</label>
+                <input type="time" id="pickup-time" name="pickup-time" min="07:00" max="17:00" required>
+
+                <button type="submit" class="btn btn-large">Place Pickup Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Hearth & Harvest Artisanal Bakery & Café. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
